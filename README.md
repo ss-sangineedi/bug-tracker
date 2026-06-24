@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bug Tracker Pro
 
 <p align="center">
@@ -153,3 +154,6 @@ Jenkins will then be available at [http://localhost:9000](http://localhost:9000)
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details 
+=======
+# bug-tracker
+>>>>>>> 79075b4464fc9db1b1462ffc87e56fb1c7bb85f6
